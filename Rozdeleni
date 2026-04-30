@@ -1,0 +1,64 @@
+Programátor 1 – Herní logika (core)
+Zodpovídá za to, že blackjack funguje správně.
+Úkoly:
+Vytvoření balíčku karet (52 karet)
+Míchání balíčku
+Rozdávání karet
+Výpočet hodnoty ruky (eso jako 1 nebo 11)
+Implementace pravidel:
+Hit
+Stand
+Double Down
+Split
+Logika dealera (tahá do 17)
+Vyhodnocení kola (výhra, prohra, remíza, blackjack)
+Výstup:
+Funkční herní logika (může běžet i bez grafiky)
+⸻
+Programátor 2 – Game flow a systém peněz
+Řeší průběh hry a propojení s UI.
+Úkoly:
+Řízení stavu hry (začátek kola, tah hráče, tah dealera, konec)
+Správa peněz (bankroll)
+Sázení
+Výplaty (např. blackjack 3:2)
+Napojení tlačítek (Hit, Stand, Double, Split)
+Komunikace s grafikou a animacemi
+Výstup:
+Hratelná verze hry s ovládáním
+⸻
+Grafik 1 – UI / Design
+Zodpovídá za celkový vzhled hry.
+Úkoly:
+Návrh herního stolu
+Rozložení prvků (karty, tlačítka, peníze)
+Design tlačítek (Hit, Stand, Double, Split)
+Zobrazení informací (peníze, skóre)
+Responsivní design (mobil, desktop)
+Výstup:
+Kompletní návrh UI (např. ve Figmě nebo jako hotové styly)
+⸻
+Grafik 2 – Karty a animace
+Zodpovídá za vizuální prvky a efekty.
+Úkoly:
+Grafika karet (celý balíček)
+Zadní strana karty
+Návrh žetonů
+Animace:
+Rozdávání karet
+Otočení karty
+Pohyb žetonů
+Efekty (výhra, prohra)
+Výstup:
+Připravené assety a animace pro použití ve hře
+⸻
+Propojení práce
+Programátor 1 vytváří funkce jako:
+dealCard()
+calculateScore()
+Programátor 2 řídí průběh hry:
+spouští animace
+reaguje na akce hráče
+vyhodnocuje výsledky
+Grafici dodávají:
+obrázky (PNG, SVG)
